@@ -15,7 +15,7 @@ Humans focus on the hardest part of a problem, because that's where the real wor
 
 Further:
 
-- [The paradox at the heart of AI and science | Terence Tao](https://www.youtube.com/watch?v=svl_1upFpQo)
+- [The paradox at the heart of AI and science - Terence Tao](https://www.youtube.com/watch?v=svl_1upFpQo)
 
 > They excel at breadth, and humans excel at depth. I think they're very complementary. But our current way of doing math and science is focused on depth because that's where human expertise is, because humans can't do breadth. We have to redesign the way we do science to take full advantage of this breadth capability that we now have.
 >
