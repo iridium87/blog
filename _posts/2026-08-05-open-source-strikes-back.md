@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Open source will take back the frontier"
+title: "Open source strikes back"
 date: 2026-08-05 10:00:00 +0100
 categories: [AI, LLM, predictions]
 ---
