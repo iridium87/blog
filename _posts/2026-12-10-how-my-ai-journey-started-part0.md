@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "How my AI journey started"
+title: "How my AI journey started - Part 0"
 date: 2026-12-10 10:00:00 +0100
 categories: [AI, LLM, notes]
 ---
